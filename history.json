@@ -394,5 +394,14 @@
     "duration_min": 20.89,
     "video_file": "podcast_ep44_20261128_160537.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 45,
+    "topic": "The 'What's Up?' Wake-Up Call: From Casual Greetings to Confident Conversations",
+    "date": "2026-11-29T16:23:28.291549",
+    "duration_sec": 1267.87,
+    "duration_min": 21.13,
+    "video_file": "podcast_ep45_20261129_160827.mp4",
+    "platform": "None"
   }
 ]
