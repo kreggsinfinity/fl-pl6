@@ -403,5 +403,14 @@
     "duration_min": 21.13,
     "video_file": "podcast_ep45_20261129_160827.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "The 'I'm Not Sure' Slump: From Hesitation to Confident Declarations",
+    "date": "2026-11-30T20:24:37.907912",
+    "duration_sec": 1236.65,
+    "duration_min": 20.61,
+    "video_file": "podcast_ep46_20261130_200647.mp4",
+    "platform": "None"
   }
 ]
