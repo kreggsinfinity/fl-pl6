@@ -412,5 +412,14 @@
     "duration_min": 20.61,
     "video_file": "podcast_ep46_20261130_200647.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "The 'What Do You Mean?' Minefield: Asking for Clarity Without Sounding Annoyed",
+    "date": "2026-12-02T04:29:44.470949",
+    "duration_sec": 1305.86,
+    "duration_min": 21.76,
+    "video_file": "podcast_ep47_20261202_041430.mp4",
+    "platform": "None"
   }
 ]
