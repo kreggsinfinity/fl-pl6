@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.76,
     "video_file": "podcast_ep47_20261202_041430.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The 'Make' vs 'Do' Showdown",
+    "date": "2026-12-03T09:10:47.623745",
+    "duration_sec": 1318.51,
+    "duration_min": 21.98,
+    "video_file": "podcast_ep48_20261203_085256.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
