@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.98,
     "video_file": "podcast_ep48_20261203_085256.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "The 'You Know' Nuance: From Filler Filler to Fluent Friendliness",
+    "date": "2026-12-04T16:08:04.727189",
+    "duration_sec": 1247.23,
+    "duration_min": 20.79,
+    "video_file": "podcast_ep49_20261204_155033.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
