@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.79,
     "video_file": "podcast_ep49_20261204_155033.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "The 'No Worries!' Nuance: Mastering Casual 'It's Okay' with Native Polish",
+    "date": "2026-12-05T16:33:12.647031",
+    "duration_sec": 1333.54,
+    "duration_min": 22.23,
+    "video_file": "podcast_ep50_20261205_161531.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
