@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.23,
     "video_file": "podcast_ep50_20261205_161531.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "The 'Going To' vs. 'Going To Be' Gambit: Future Tense Without the Tension",
+    "date": "2026-12-06T16:34:13.097845",
+    "duration_sec": 1228.85,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep51_20261206_161648.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
