@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.48,
     "video_file": "podcast_ep51_20261206_161648.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "The 'It's Like...' Slip-Up: From Vague Comparisons to Vivid Descriptions",
+    "date": "2026-12-07T21:06:06.915824",
+    "duration_sec": 1235.16,
+    "duration_min": 20.59,
+    "video_file": "podcast_ep52_20261207_205149.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
