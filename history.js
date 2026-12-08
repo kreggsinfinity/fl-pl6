@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.59,
     "video_file": "podcast_ep52_20261207_205149.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "The 'I'm Trying My Best' Excuse: From Apology to Authority",
+    "date": "2026-12-08T19:41:31.615296",
+    "duration_sec": 1281.6,
+    "duration_min": 21.36,
+    "video_file": "podcast_ep53_20261208_192704.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
