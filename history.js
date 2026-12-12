@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.97,
     "video_file": "podcast_ep55_20261210_235641.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "The 'Perfectly Imperfect' Pronunciation: Owning Your Accent with Confidence",
+    "date": "2026-12-12T00:39:32.239679",
+    "duration_sec": 1304.97,
+    "duration_min": 21.75,
+    "video_file": "podcast_ep56_20261212_002202.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
