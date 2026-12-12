@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.75,
     "video_file": "podcast_ep56_20261212_002202.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "The 'It Depends' Dilemma: From Vague Answers to Confident, Contextual Clarity",
+    "date": "2026-12-12T23:11:16.995752",
+    "duration_sec": 1212.17,
+    "duration_min": 20.2,
+    "video_file": "podcast_ep57_20261212_230002.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
