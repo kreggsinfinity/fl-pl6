@@ -511,5 +511,14 @@
     "duration_min": 20.2,
     "video_file": "podcast_ep57_20261212_230002.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "The 'I Think...' Tangle: From Hesitation to Assertive Expression",
+    "date": "2026-12-13T22:55:42.148769",
+    "duration_sec": 1228.73,
+    "duration_min": 20.48,
+    "video_file": "podcast_ep58_20261213_224417.mp4",
+    "platform": "None"
   }
 ]
