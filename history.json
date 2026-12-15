@@ -520,5 +520,14 @@
     "duration_min": 20.48,
     "video_file": "podcast_ep58_20261213_224417.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "The 'You Should Have Told Me!' Nightmare: Turning Past Grievances into Graceful Conversations",
+    "date": "2026-12-15T03:35:55.076652",
+    "duration_sec": 1141.32,
+    "duration_min": 19.02,
+    "video_file": "podcast_ep59_20261215_032550.mp4",
+    "platform": "None"
   }
 ]
