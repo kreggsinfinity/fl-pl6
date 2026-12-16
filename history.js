@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.99,
     "video_file": "podcast_ep60_20261216_025312.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "The 'I Will Be There' Bluff: From Vague Promises to Reliable Commitments",
+    "date": "2026-12-16T18:04:21.374447",
+    "duration_sec": 1207.22,
+    "duration_min": 20.12,
+    "video_file": "podcast_ep61_20261216_175241.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
