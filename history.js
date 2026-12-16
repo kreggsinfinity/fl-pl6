@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.02,
     "video_file": "podcast_ep59_20261215_032550.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "The 'For Example' Fumble: From 'Like' to 'Legit' Explanations",
+    "date": "2026-12-16T03:09:32.745155",
+    "duration_sec": 1199.13,
+    "duration_min": 19.99,
+    "video_file": "podcast_ep60_20261216_025312.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
