@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.12,
     "video_file": "podcast_ep61_20261216_175241.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "The 'What's the Big Deal?' Slip-Up: Turning Small Talk into Significant Statements",
+    "date": "2026-12-17T14:22:21.325634",
+    "duration_sec": 1348.51,
+    "duration_min": 22.48,
+    "video_file": "podcast_ep62_20261217_140654.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
