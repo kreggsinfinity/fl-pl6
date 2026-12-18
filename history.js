@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.48,
     "video_file": "podcast_ep62_20261217_140654.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "The 'Um...' Undercurrent: Drowning Out Hesitation for Effortless Flow",
+    "date": "2026-12-18T14:02:36.315235",
+    "duration_sec": 1231.97,
+    "duration_min": 20.53,
+    "video_file": "podcast_ep63_20261218_134434.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
