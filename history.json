@@ -565,5 +565,14 @@
     "duration_min": 20.53,
     "video_file": "podcast_ep63_20261218_134434.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "The 'Could I Maybe Possibly' Maze: Unlocking Directness with Kindness",
+    "date": "2026-12-19T13:18:31.315262",
+    "duration_sec": 1327.68,
+    "duration_min": 22.13,
+    "video_file": "podcast_ep64_20261219_130351.mp4",
+    "platform": "None"
   }
 ]
