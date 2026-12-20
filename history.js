@@ -575,6 +575,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.13,
     "video_file": "podcast_ep64_20261219_130351.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "Over-Apologizing in English",
+    "date": "2026-12-20T13:27:16.350567",
+    "duration_sec": 1316.47,
+    "duration_min": 21.94,
+    "video_file": "podcast_ep65_20261220_130933.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
