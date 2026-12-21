@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.94,
     "video_file": "podcast_ep65_20261220_130933.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "The 'Whatever!' Whisper: From Dismissive to Diplomatic Responses",
+    "date": "2026-12-21T17:00:09.517011",
+    "duration_sec": 1217.71,
+    "duration_min": 20.3,
+    "video_file": "podcast_ep66_20261221_164616.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
