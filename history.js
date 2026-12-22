@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.3,
     "video_file": "podcast_ep66_20261221_164616.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "The 'Sorry, I Don't Understand' Spiral: From Confusion to Clarity with Confidence",
+    "date": "2026-12-22T15:09:58.585580",
+    "duration_sec": 1271.3,
+    "duration_min": 21.19,
+    "video_file": "podcast_ep67_20261222_145321.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
