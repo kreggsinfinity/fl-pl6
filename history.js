@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.19,
     "video_file": "podcast_ep67_20261222_145321.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "The 'Too Much' Trap: Saying 'Enough' Without Sounding Rude",
+    "date": "2026-12-23T15:05:04.470202",
+    "duration_sec": 1282.03,
+    "duration_min": 21.37,
+    "video_file": "podcast_ep68_20261223_144509.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
