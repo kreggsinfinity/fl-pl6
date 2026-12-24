@@ -610,5 +610,14 @@
     "duration_min": 21.37,
     "video_file": "podcast_ep68_20261223_144509.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "The 'So, Like...' Symphony: From Filler Frenzy to Fluent Flow",
+    "date": "2026-12-24T14:59:56.830726",
+    "duration_sec": 1253.54,
+    "duration_min": 20.89,
+    "video_file": "podcast_ep69_20261224_144536.mp4",
+    "platform": "None"
   }
 ]
