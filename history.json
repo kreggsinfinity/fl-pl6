@@ -619,5 +619,14 @@
     "duration_min": 20.89,
     "video_file": "podcast_ep69_20261224_144536.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "The 'My Bad' Moment: Owning Your Oopsies with Grace and Gusto",
+    "date": "2026-12-25T14:52:21.463385",
+    "duration_sec": 1260.53,
+    "duration_min": 21.01,
+    "video_file": "podcast_ep70_20261225_143825.mp4",
+    "platform": "None"
   }
 ]
