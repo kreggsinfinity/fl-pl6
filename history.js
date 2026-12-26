@@ -629,6 +629,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.01,
     "video_file": "podcast_ep70_20261225_143825.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "The 'Just Sayin'' Slip-Up: From Passive Aggression to Polite Persuasion",
+    "date": "2026-12-26T14:14:39.120044",
+    "duration_sec": 1252.41,
+    "duration_min": 20.87,
+    "video_file": "podcast_ep71_20261226_140303.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
