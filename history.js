@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.87,
     "video_file": "podcast_ep71_20261226_140303.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "The 'Is It Just Me?' Inquiry: Navigating Shared Experiences & Avoiding Social Awkwardness",
+    "date": "2026-12-27T14:38:42.079628",
+    "duration_sec": 1222.13,
+    "duration_min": 20.37,
+    "video_file": "podcast_ep72_20261227_142136.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
