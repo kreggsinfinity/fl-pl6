@@ -646,5 +646,14 @@
     "duration_min": 20.37,
     "video_file": "podcast_ep72_20261227_142136.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "The 'Actually...' Antidote: Polite Corrections Without the Sting",
+    "date": "2026-12-28T17:50:48.546817",
+    "duration_sec": 1248.93,
+    "duration_min": 20.82,
+    "video_file": "podcast_ep73_20261228_173839.mp4",
+    "platform": "None"
   }
 ]
