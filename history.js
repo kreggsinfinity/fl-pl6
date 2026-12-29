@@ -656,6 +656,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.82,
     "video_file": "podcast_ep73_20261228_173839.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "The 'Kind Of' Quandary: From Vague Vagueness to Vivid Verbiage",
+    "date": "2026-12-29T15:56:03.313354",
+    "duration_sec": 1274.35,
+    "duration_min": 21.24,
+    "video_file": "podcast_ep74_20261229_154238.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
