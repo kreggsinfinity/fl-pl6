@@ -664,5 +664,14 @@
     "duration_min": 21.24,
     "video_file": "podcast_ep74_20261229_154238.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "The 'Let's Sync Up' Shuffle: Mastering Collaborative English Without the Chaos",
+    "date": "2026-12-30T15:13:07.152156",
+    "duration_sec": 1266.58,
+    "duration_min": 21.11,
+    "video_file": "podcast_ep75_20261230_145831.mp4",
+    "platform": "None"
   }
 ]
