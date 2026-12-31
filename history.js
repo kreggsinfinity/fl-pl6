@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.11,
     "video_file": "podcast_ep75_20261230_145831.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "The 'You See?' Symphony: From Confusing Fillers to Confident Connections",
+    "date": "2026-12-31T15:30:13.437883",
+    "duration_sec": 1299.89,
+    "duration_min": 21.66,
+    "video_file": "podcast_ep76_20261231_151152.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
