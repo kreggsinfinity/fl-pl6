@@ -682,5 +682,14 @@
     "duration_min": 21.66,
     "video_file": "podcast_ep76_20261231_151152.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "The 'As Soon As Possible' Tightrope: Balancing Urgency and Politeness",
+    "date": "2027-01-01T15:53:50.295707",
+    "duration_sec": 1302.98,
+    "duration_min": 21.72,
+    "video_file": "podcast_ep77_20270101_154232.mp4",
+    "platform": "None"
   }
 ]
