@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.72,
     "video_file": "podcast_ep77_20270101_154232.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "The 'Basically...' Blindspot: From Filler to Focused Clarity",
+    "date": "2027-01-02T14:39:10.726553",
+    "duration_sec": 1242.69,
+    "duration_min": 20.71,
+    "video_file": "podcast_ep78_20270102_142143.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
